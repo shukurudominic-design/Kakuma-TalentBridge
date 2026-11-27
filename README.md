@@ -2,7 +2,8 @@
 
 ### From Displaced Talent to Global Opportunity.
 
-**Live Link** 
+**Live Link** https://kakumatalentbridge.vercel.app/
+
 **Pitch Deck Link** https://www.canva.com/design/DAHcHWYsplM/fu1H7SMw2j4FQ-UxFc_BCQ/edit
 
 
